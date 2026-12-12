@@ -101,6 +101,21 @@ hobbies: [Music curation, Tech research, Building micro-tools]
 
 ---
 
+### Certifications
+
+<a href="https://www.boot.dev/certificates/ffaf04c3-2503-4db2-acd5-f1481268f6dc" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Boot.dev-Learn_Git-1ED760?style=flat-square&logo=git&logoColor=F05032&labelColor=0d1117" alt="Boot.dev - Learn Git" align="absmiddle" />
+</a> — Branching, merging, rebasing, resetting, amending commits, and remote workflows.
+
+<!-- Add future certificates right below like this:
+<br/>
+<a href="CERTIFICATE_URL" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Boot.dev-Course_Name-1ED760?style=flat-square&logo=python&logoColor=white&labelColor=0d1117" alt="Boot.dev - Course Name" align="absmiddle" />
+</a> — Short summary of what you learned.
+-->
+
+---
+
 ### GitHub Activity & Metrics
 
 <div align="center">
