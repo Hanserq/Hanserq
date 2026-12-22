@@ -156,11 +156,11 @@ hobbies: [Music curation, Tech research, Building micro-tools]
 ### Recent Activity
 
 <!--START_SECTION:activity-->
+- Created branch `main` in [Hanserq/nuked](https://github.com/Hanserq/nuked)
 - Pushed commits to [Hanserq/Sazzle](https://github.com/Hanserq/Sazzle)
 - Created branch `operating-system` in [Hanserq/Sazzle](https://github.com/Hanserq/Sazzle)
 - Created branch `main` in [Hanserq/Sazzle](https://github.com/Hanserq/Sazzle)
 - Pushed commits to [Hanserq/Tackpad](https://github.com/Hanserq/Tackpad)
-- Pushed commits to [Hanserq/Hanserq](https://github.com/Hanserq/Hanserq)
 <!--END_SECTION:activity-->
 
 ---
